@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4yBklx5mR+zpOELKOZ1hXReek5nZypupYO88Dqqax28=' 'sha256-9SMZhRPUH1bgZtr4pvx4V/oMcZQ4P57m5/2sA9J9lK0=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0ENi88hCKmq9R2ynKjeCpNhZDVqXkV3L7Z4D4/v4mVw=' 'sha256-NhcVMdkDrxKOHfuZhv+B+bIOzxBeh1vDxp8dDcKsq9s=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#066b75">
@@ -313,13 +313,13 @@ textarea[hidden]{display:none}
 <script>
 /* ---- BRAND: change the name here to white-label a copy ---- */
 var BRAND = {name:"Gifty"};
-var CONTACT = {whatsapp:"923009560955"};   /* your WhatsApp number, digits with country code */
+var CONTACT = {whatsapp:"923009560955",showDetails:true};   /* your WhatsApp number, digits with country code */
 var UNLOCK_HASHES = ["16e4e1b59029a3682fc6102e9d8c453e7e84f37f0bb5fd374dc3c6a350d07a96", "8d0db5c6f4747ec97ece6066dc55455af9c06138c8bf2896e136e631ccf47c7c", "3fd2fc891149dca967c7c3609c074f0d8a556295dfe3c794e5571813cc8764b5", "e3611a9b66f09c7e18eb91b2eba868a75cbcda0a270a548660aa9b5bac75b6a0", "ead4c27019c7f686d79725bd0bcdb6efe4f340a2843334ac8809ef50f120a24e", "7611e8047cb7b77b7164fec63e19a1b461cee9c483478b385ff0bb696f901287", "312d0751c9d420e5e781cfd35d108d201cfa7051eee6ba3766984809b7d686ae", "eea8977e4c1957b7e89dbb6c25dd316f27a0e4cb755d9e2a30116e8f53ff1672", "ff4fdc678e958faca3f69ea4c110edc0eaf52c6fafc7003bd95b54bf6b747b46", "9bd860ba6e3a3b7d8f59fb398c9cdbdc0a79b1315451634f93b8093fe49d4c4a", "1739cbc48a1b19142b6b97cc23b904b69b3203735e5e944a73afcc0d6b817e0e", "1f52fbf2bcb315d250235d4c6e4f704bd5d3814311e8755059da80a21f79d121", "06c719e5ea6204e19a249cfcfa9288dd03db079a6dbb1b287ebb1b7f9743e4d3", "416e81cb70c848c009b6dcc7880094d8268e8aa986d9e899d05809d0405505ca", "99d8e1ad3049fb783daf3760a75ea409feb58cbe24a62407eafb1e7e216037e9", "9d000cf5c1f6898c238bf4d5000336a158a30f80faa654ac4c9d443d185b5194", "cdde642861284a69abd0e0408bc4bf6c9f710d2c92d3542cf85ca9da4f683415", "c16ccfed9fccbb87e37c4eb9fac66db1f256189adc40bae7947d529772e62f56", "95d8651ed87c0b295282fa1023814983b8990b69d4cf2b07d1353523d46a348f", "6b5b03acdf87b9616592416290f7cf2fc34232741899c436b55025790e9d8efa", "33f673abe0f8fbc08eeef7f88338c9f903904bc29bd0d5645865310dac663a8f", "1c0f1958b8abb0aae37aed348d5d02bbe332abfdd13611e3d3d9d12daa47a15e", "bef093b358e0532a316d38d3211f89bc6287995ed96275e5eab646f2ac6d413c", "f3a05fe0dd3d2f3ad96e89116930093d21f269c9ad9bb1baa640fa7f788eadde", "eb9c0516894badbe90a038f7c14131d58eb80f38aeedda832771396d66c603dc", "94bf2cbb17da55bd12aa6aba4c43c175880e22e9999757b6a53a8481f89af210", "e7d04e98c5f64f9427713e90bb354f2c84842e1a0ec3d8d794e3b003c7ffe278", "4bf4e5f026a43cf0fe8be645c2f62c227f8153b4a7efd67ce39a46aa7dfaec90", "9e2864f6c9f0d07c5ce5e71c1e067cc93bcb8a9ed31572827706711d352a8117", "d60f31d35ca385890bbac17221d1e720989f93c81d891a43e9d31d36c3d0cd4f"];
 
 /* ---- PAYMENT SETTINGS: where money is received ---- */
 var DEST = [
-  {id:"skrill", label:"Skrill", note:"Skrill email", detail:""},
-  {id:"easypaisa", label:"Easypaisa", note:"Easypaisa account (IBAN)", detail:""}
+  {id:"skrill", label:"Skrill", note:"Skrill email", detail:atob("SGF6ZWwuTnlsZUBnbWFpbC5jb20=")},
+  {id:"easypaisa", label:"Easypaisa", note:"Easypaisa account (IBAN)", detail:atob("UEsxN1RNRkIwMDAwMDAwMDYxMjg0MDQ5")}
 ];
 /* ---- how a payer can send: field = what the payer fills in ---- */
 var VIA = [
@@ -684,7 +684,7 @@ var VIA = [
     $("payerLabel").textContent = "4. " + via.field;
     $("payerField").placeholder = via.ph;
     $("resTitle").textContent = "Send $" + pay.amount + " via " + (via.phrase || via.label) + " to " + to.label;
-    var onRequest = !!CONTACT.whatsapp;
+    var onRequest = !!CONTACT.whatsapp && !CONTACT.showDetails;
     $("destNote").textContent = onRequest ? "Payment details" : to.note;
     $("destDetail").textContent = onRequest ? "Sent to you on WhatsApp when you ask" : to.detail;
     $("copyDest").hidden = onRequest;
@@ -693,7 +693,7 @@ var VIA = [
     $("noteText").textContent = BRAND.name + " support, $" + pay.amount + " via " + (via.phrase || via.label) +
       (who ? ", from " + who : "") + ". Ref " + REF;
     var ask = $("askWa");
-    if (CONTACT.whatsapp) { ask.hidden = false; ask.href = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent("Hi, I would like to unlock " + BRAND.name + ". " + $("noteText").textContent); }
+    if (CONTACT.whatsapp) { ask.hidden = false; ask.textContent = onRequest ? "Ask for payment details on WhatsApp" : "Paid? Send proof on WhatsApp for your code"; ask.href = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent((onRequest ? "Hi, I would like to unlock " : "Hi, I have paid to unlock ") + BRAND.name + ". " + $("noteText").textContent); }
     else ask.hidden = true;
   }
   function setAmount(n, fromCustom){
