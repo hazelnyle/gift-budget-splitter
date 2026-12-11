@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0ENi88hCKmq9R2ynKjeCpNhZDVqXkV3L7Z4D4/v4mVw=' 'sha256-NhcVMdkDrxKOHfuZhv+B+bIOzxBeh1vDxp8dDcKsq9s=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-osuhDTM/bWc4nRg3Zu9rnshJpn0SAMd/XN2NwSugH5s=' 'sha256-Efv4g/CXZQHgXDeC5nC2x3KJhKhz461ljSA79RKpZRY=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#066b75">
@@ -259,16 +259,14 @@ textarea[hidden]{display:none}
 
   <section class="card" id="payCard" aria-labelledby="h-pay">
     <h2 id="h-pay">Unlock Gifty</h2>
-    <p class="fine">The first 3 copies and draws are free. Unlock 30 days from $1. Choose how you pay and where it goes.</p>
+    <p class="fine">The first 3 copies and draws are free. Then choose a plan: $1.50 per month or $12 per year. Choose how you pay and where it goes.</p>
     <p class="fine" id="gateStatus" role="status"></p>
 
     <div class="step">
-      <span class="lbl" id="lbl-amt">1. Amount</span>
+      <span class="lbl" id="lbl-amt">1. Plan</span>
       <div class="amounts" role="group" aria-labelledby="lbl-amt" id="amounts">
-        <button type="button" data-amt="1" aria-pressed="false">$1</button>
-        <button type="button" data-amt="3" aria-pressed="true">$3</button>
-        <button type="button" data-amt="5" aria-pressed="false">$5</button>
-        <input id="customAmt" type="number" inputmode="decimal" min="1" placeholder="Other, $1+" aria-label="Other amount in dollars, minimum 1">
+        <button type="button" data-amt="1.5" aria-pressed="true">$1.50 / month</button>
+        <button type="button" data-amt="12" aria-pressed="false">$12 / year</button>
       </div>
     </div>
 
@@ -315,6 +313,7 @@ textarea[hidden]{display:none}
 var BRAND = {name:"Gifty"};
 var CONTACT = {whatsapp:"923009560955",showDetails:true};   /* your WhatsApp number, digits with country code */
 var UNLOCK_HASHES = ["16e4e1b59029a3682fc6102e9d8c453e7e84f37f0bb5fd374dc3c6a350d07a96", "8d0db5c6f4747ec97ece6066dc55455af9c06138c8bf2896e136e631ccf47c7c", "3fd2fc891149dca967c7c3609c074f0d8a556295dfe3c794e5571813cc8764b5", "e3611a9b66f09c7e18eb91b2eba868a75cbcda0a270a548660aa9b5bac75b6a0", "ead4c27019c7f686d79725bd0bcdb6efe4f340a2843334ac8809ef50f120a24e", "7611e8047cb7b77b7164fec63e19a1b461cee9c483478b385ff0bb696f901287", "312d0751c9d420e5e781cfd35d108d201cfa7051eee6ba3766984809b7d686ae", "eea8977e4c1957b7e89dbb6c25dd316f27a0e4cb755d9e2a30116e8f53ff1672", "ff4fdc678e958faca3f69ea4c110edc0eaf52c6fafc7003bd95b54bf6b747b46", "9bd860ba6e3a3b7d8f59fb398c9cdbdc0a79b1315451634f93b8093fe49d4c4a", "1739cbc48a1b19142b6b97cc23b904b69b3203735e5e944a73afcc0d6b817e0e", "1f52fbf2bcb315d250235d4c6e4f704bd5d3814311e8755059da80a21f79d121", "06c719e5ea6204e19a249cfcfa9288dd03db079a6dbb1b287ebb1b7f9743e4d3", "416e81cb70c848c009b6dcc7880094d8268e8aa986d9e899d05809d0405505ca", "99d8e1ad3049fb783daf3760a75ea409feb58cbe24a62407eafb1e7e216037e9", "9d000cf5c1f6898c238bf4d5000336a158a30f80faa654ac4c9d443d185b5194", "cdde642861284a69abd0e0408bc4bf6c9f710d2c92d3542cf85ca9da4f683415", "c16ccfed9fccbb87e37c4eb9fac66db1f256189adc40bae7947d529772e62f56", "95d8651ed87c0b295282fa1023814983b8990b69d4cf2b07d1353523d46a348f", "6b5b03acdf87b9616592416290f7cf2fc34232741899c436b55025790e9d8efa", "33f673abe0f8fbc08eeef7f88338c9f903904bc29bd0d5645865310dac663a8f", "1c0f1958b8abb0aae37aed348d5d02bbe332abfdd13611e3d3d9d12daa47a15e", "bef093b358e0532a316d38d3211f89bc6287995ed96275e5eab646f2ac6d413c", "f3a05fe0dd3d2f3ad96e89116930093d21f269c9ad9bb1baa640fa7f788eadde", "eb9c0516894badbe90a038f7c14131d58eb80f38aeedda832771396d66c603dc", "94bf2cbb17da55bd12aa6aba4c43c175880e22e9999757b6a53a8481f89af210", "e7d04e98c5f64f9427713e90bb354f2c84842e1a0ec3d8d794e3b003c7ffe278", "4bf4e5f026a43cf0fe8be645c2f62c227f8153b4a7efd67ce39a46aa7dfaec90", "9e2864f6c9f0d07c5ce5e71c1e067cc93bcb8a9ed31572827706711d352a8117", "d60f31d35ca385890bbac17221d1e720989f93c81d891a43e9d31d36c3d0cd4f"];
+var YEAR_HASHES = ["733f537fd027eef97ce7ef75ee86416e81c01fa76aba174b15d3c23860e23d9a", "4f9cfbe7d05997b8f74e877bef2256d30d33a2b8f90cba10747c48cb15ac4868", "75ff1050f022f6a80015f481c76088750aa53ffb6fa0abc81e9eb0c7c8f1d160", "df992d478e6e3b698f95257c8f8400a425fd620bda3389a6af269bbe50c0f368", "b7edc5d15891ab75ad1dd3bc87c15e65d1cab7d543256109b6e892c271a7ebd6", "f4ac8f76ec3c4985a24d895a5965be3f3958cce0c6be1b1ca823374b78b2afb7", "ad387485c37b6858253cbad0275b14d887f2755f3ac098fcb243dcbe212e29f0", "17b652410f1c1616aabeabe6c099c95947f3774909230afd3ec1abdab11c6332", "2132c41310a11e28325980a6f2d36f5aa4a7cd3c2d66a092e98bf8b7b246738c", "75caf39044161331fe508f521d7ae9c4cc317c60c1f4c193bfc0ad3aa864f86e", "4554b397f85921018c53edb3582937f4c7e51650509e0c81301ca2cc4f1df7e8", "17e90c9181d4d6179a84fc03a67a076e0bf4f13a227b77c0bab7e04392ba2f99", "a64d5730032e375dc386e8a6ed21a10206d46844f8a0c2da3491dd5a0e670a8a", "bb7ad0cf6feed4d60d04bac1422ad922490a97a68d7a5286178f08beefc8f83a", "20e99f02445fbe2c2afe89c8ae4dd8ab91f1378103b36eba549ec45f179b19e0"];
 
 /* ---- PAYMENT SETTINGS: where money is received ---- */
 var DEST = [
@@ -658,7 +657,8 @@ var VIA = [
   });
 
   /* ---- support section: amount, pay via, send to, payer details ---- */
-  var pay = {amount:3, via:"wise", to:"skrill"};
+  var pay = {amount:1.5, via:"wise", to:"skrill"};
+  function priceTxt(){ return pay.amount === 12 ? "$12 (yearly)" : "$1.50 (monthly)"; }
   var REF = "GBS-" + (function(){
     var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", s = "";
     for (var i = 0; i < 4; i++) s += a.charAt(Math.floor(Math.random() * a.length));
@@ -683,14 +683,14 @@ var VIA = [
 
     $("payerLabel").textContent = "4. " + via.field;
     $("payerField").placeholder = via.ph;
-    $("resTitle").textContent = "Send $" + pay.amount + " via " + (via.phrase || via.label) + " to " + to.label;
+    $("resTitle").textContent = "Send " + priceTxt() + " via " + (via.phrase || via.label) + " to " + to.label;
     var onRequest = !!CONTACT.whatsapp && !CONTACT.showDetails;
     $("destNote").textContent = onRequest ? "Payment details" : to.note;
     $("destDetail").textContent = onRequest ? "Sent to you on WhatsApp when you ask" : to.detail;
     $("copyDest").hidden = onRequest;
 
     var who = $("payerField").value.trim();
-    $("noteText").textContent = BRAND.name + " support, $" + pay.amount + " via " + (via.phrase || via.label) +
+    $("noteText").textContent = BRAND.name + " unlock, " + priceTxt() + " via " + (via.phrase || via.label) +
       (who ? ", from " + who : "") + ". Ref " + REF;
     var ask = $("askWa");
     if (CONTACT.whatsapp) { ask.hidden = false; ask.textContent = onRequest ? "Ask for payment details on WhatsApp" : "Paid? Send proof on WhatsApp for your code"; ask.href = "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent((onRequest ? "Hi, I would like to unlock " : "Hi, I have paid to unlock ") + BRAND.name + ". " + $("noteText").textContent); }
@@ -699,22 +699,14 @@ var VIA = [
   function setAmount(n, fromCustom){
     pay.amount = n;
     Array.prototype.forEach.call($("amounts").querySelectorAll("button"), function(b){
-      b.setAttribute("aria-pressed", (!fromCustom && parseInt(b.getAttribute("data-amt"), 10) === n) ? "true" : "false");
+      b.setAttribute("aria-pressed", (!fromCustom && parseFloat(b.getAttribute("data-amt")) === n) ? "true" : "false");
     });
     renderPay();
   }
   $("amounts").addEventListener("click", function(e){
     var b = e.target.closest("button[data-amt]"); if (!b) return;
-    $("customAmt").value = "";
     $("payMsg").textContent = "";
-    setAmount(parseInt(b.getAttribute("data-amt"), 10), false);
-  });
-  $("customAmt").addEventListener("input", function(e){
-    var n = Math.floor(parseFloat(e.target.value));
-    if (!isFinite(n)) { $("payMsg").textContent = ""; return; }
-    if (n < 1) { $("payMsg").textContent = "The minimum is $1."; setAmount(1, true); return; }
-    $("payMsg").textContent = "";
-    setAmount(n, true);
+    setAmount(parseFloat(b.getAttribute("data-amt")), false);
   });
   $("payerField").addEventListener("input", renderPay);
   $("copyDest").addEventListener("click", function(){
@@ -779,16 +771,17 @@ var VIA = [
     var gt = store.gate;
     if (gt.unlockUntil > Date.now()) return true;
     if (gt.used < FREE) { gt.used++; save(); renderGate(); return true; }
-    $("unlockMsg").textContent = "You have used your 3 free copies and draws. Unlock from $1 to keep going.";
+    $("unlockMsg").textContent = "You have used your 3 free copies and draws. Unlock from $1.50 a month to keep going.";
     try { $("payCard").scrollIntoView({behavior:"smooth", block:"start"}); } catch(e) {}
     return false;
   }
   $("unlockBtn").addEventListener("click", function(){
     var code = $("codeField").value.toUpperCase().replace(/[^A-Z0-9]/g, "");
     if (code.length < 6) { $("unlockMsg").textContent = "Enter the code you were sent."; return; }
-    if (UNLOCK_HASHES.indexOf(sha256hex(code)) >= 0) {
-      store.gate.unlockUntil = Date.now() + DAYS * 86400000; save(); renderGate();
-      $("unlockMsg").textContent = "Unlocked for 30 days. Thank you!";
+    var hh = sha256hex(code), yr = YEAR_HASHES.indexOf(hh) >= 0;
+    if (yr || UNLOCK_HASHES.indexOf(hh) >= 0) {
+      store.gate.unlockUntil = Date.now() + (yr ? 366 : DAYS) * 86400000; save(); renderGate();
+      $("unlockMsg").textContent = yr ? "Unlocked for a year. Thank you!" : "Unlocked for 31 days. Thank you!";
       $("codeField").value = "";
     } else {
       $("unlockMsg").textContent = "That code did not match. Check it and try again.";
