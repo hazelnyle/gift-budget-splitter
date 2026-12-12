@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-osuhDTM/bWc4nRg3Zu9rnshJpn0SAMd/XN2NwSugH5s=' 'sha256-Efv4g/CXZQHgXDeC5nC2x3KJhKhz461ljSA79RKpZRY=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-88mRV8jG1dYWZOdeh4NAKrADetPBmsNQ2cAW/KdcGx4=' 'sha256-Efv4g/CXZQHgXDeC5nC2x3KJhKhz461ljSA79RKpZRY=' 'sha256-uMUkCsD/MXZKHJWpCIUc1pYrvGeVsCtD5hQ30dOgQVU='; style-src 'sha256-qwoy/pADbfMdfpl1uCd16U+hSh87AwtLIH+wWzapdSg=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#066b75">
@@ -318,7 +318,8 @@ var YEAR_HASHES = ["733f537fd027eef97ce7ef75ee86416e81c01fa76aba174b15d3c23860e2
 /* ---- PAYMENT SETTINGS: where money is received ---- */
 var DEST = [
   {id:"skrill", label:"Skrill", note:"Skrill email", detail:atob("SGF6ZWwuTnlsZUBnbWFpbC5jb20=")},
-  {id:"easypaisa", label:"Easypaisa", note:"Easypaisa account (IBAN)", detail:atob("UEsxN1RNRkIwMDAwMDAwMDYxMjg0MDQ5")}
+  {id:"easypaisa", label:"Easypaisa", note:"Easypaisa account (IBAN)", detail:atob("UEsxN1RNRkIwMDAwMDAwMDYxMjg0MDQ5")},
+  {id:"remitly", label:"Remitly", note:"Remitly payment link (US, Canada or UK payers)", detail:"https://remit.ly/pay/hazelnylem9427"}
 ];
 /* ---- how a payer can send: field = what the payer fills in ---- */
 var VIA = [
